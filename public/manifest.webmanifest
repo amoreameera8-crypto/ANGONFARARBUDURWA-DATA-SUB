@@ -1,0 +1,25 @@
+{
+  "name": "Angonfararbudurwa Data",
+  "short_name": "Angon Data",
+  "lang": "ha",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#3B0764",
+  "background_color": "#3B0764",
+  "description": "Data mai sauki, Airtime, Cable TV da NEPA daga Engr. Abba Amore",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

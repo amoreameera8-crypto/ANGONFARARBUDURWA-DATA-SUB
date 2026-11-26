@@ -1,0 +1,27 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "angonfararbudurwa data",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "angondata",
+  "start_url": "/",
+  "theme_color": "#cfcdc2",
+  "icons": [
+    {
+      "src": "https://ais-dev-j7hgpdsg4kpdjj4lll4cir-1020608406363.europe-west2.run.app/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "angonfararbudurwa",
+  "description": "engrabbaamoreyakawomuku datamaisaukinkudinsayadakumakatinkiraKodaanabinka bashialayinwayarkazakayikiri"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Angonfararbudurwa",
+  "description": "Data Mai Sauki, Mai Rahusa — Royal Hausa VTU & Bill Payment Platform with Biometric Security",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
